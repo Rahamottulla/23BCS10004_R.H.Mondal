@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<h2>Student Registration Form</h2>
+<form>
+    <label for="name">Full Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+<label for="gender">Gender:</label><br>
+<select id="gender" name="gender" required>
+  <option value="">Select</option>
+  <option value="male">Male</option>
+  <option value="female">Female</option>
+  <option value="other">Other</option>
+  <option value="prefer_not_say">Prefer not to say</option>
+</select><br><br>
+
+<label for="age">Age:</label><br>
+<input type="number" id="age" name="age" min="16" max="100" required><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="phone">Phone Number:</label><br>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required><br><br>
+   
+    <label for="college State">College state:</label><br>
+    <select id="college state" name="college state" required>
+      <option value="">Select</option>
+      <option value="punjab">Punjab</option>
+      <option value="Himachal">Himachal</option>
+      <option value="UP">Uttar Pradesh</option>
+      <option value="AP">Andhra Pradesh</option>
+      <option value="WB">West Bengal</option>
+       </select><br><br>
+   
+    <label for="college">College:</label><br>
+    <select id="college" name="college" required>
+      <option value="">Select</option>
+      <option value="CU">Chandigarh University</option>
+      <option value="CGC">Chandigarh Group of college</option>
+      <option value="LPU">Lovely Professional University</option>
+      <option value="Amity">Amity University</option>
+      <option value="ADAMAS">ADAMAS University</option>
+      <option value="KOL">Kolkata University</option>
+      <option value="BWN">Burdwan University</option>
+       </select><br><br>
+   
+
+    <label for="branch">Branch:</label><br>
+    <select id="branch" name="branch" required>
+      <option value="">Select</option>
+      <option value="CSE">Computer Science</option>
+      <option value="ECE">Electronics</option>
+      <option value="ELT">Electrical</option>
+      <option value="ME">Mechanical</option>
+      <option value="civil">Civil</option>
+      <option value="auto">Automobile</option>
+      <option value="Che">Chemical</option>
+    </select><br><br>
+   
+    <label for= "Year of Study:">Year of Study::</label><br>
+    <select id="Year of Study:" name="Year of Study:" required>
+      <option value="">Select</option>
+      <option value="1st">1st Year</option>
+      <option value="2nd">2nd Year</option>
+      <option value="3rd">3rd Year</option>
+      <option value="4th">Final Year</option>
+    </select><br><br>
+
+    <label for="UID">UID:</label><br>
+    <input type="input" id="phone" name="UID" pattern="[a-z][0-9]{10}" required><br><br>
+
+    <input type="submit" value="Submit Registration Form">
+  </form>
+  <script src="script.js"></script>
+</body>
+</html>
